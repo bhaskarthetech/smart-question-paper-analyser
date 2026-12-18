@@ -1,0 +1,48 @@
+
+# Official Syllabus Mapping
+
+University: SAGE University, Indore
+Semester: III
+Department: Advance Computing
+
+## Subject 1: Data Structure and Complexity
+
+Course Code: ACTPCNDS310T
+
+| Unit | Topics |
+|---|---|
+| I | Data Structures, ADT, Arrays, Linked Lists |
+| II | Stacks, Queues, Recursion |
+| III | Trees, BST, AVL, Heap, B-Tree, B+ Tree, Red-Black Tree |
+| IV | Graphs, DFS, BFS, MST, Kruskal, Prim, Dijkstra, Floyd-Warshall |
+| V | Sorting, Searching, Hashing, Indexing |
+
+## Subject 2: Operating System & Security
+
+Course Code: ACTDCOSS009T
+
+| Unit | Topics |
+|---|---|
+| I | OS Architecture, Functions, Types, System Calls |
+| II | Process Management, Threads, CPU Scheduling |
+| III | Concurrency, Semaphores, IPC, Synchronization, Deadlocks |
+| IV | Memory Management, Paging, Virtual Memory, I/O, Disk Scheduling |
+| V | OS Security, Protection, Authentication, Malicious Code |
+
+## Bloom's Taxonomy Labels
+
+1. Remember
+2. Understand
+3. Apply
+4. Analyse
+5. Evaluate
+6. Create
+
+## Dataset Policy
+
+- Use publicly accessible examination questions.
+- Preserve original source URLs.
+- Manually verify unit and Bloom labels.
+- Remove duplicate questions.
+- Keep training and testing data separate.
+- Do not fabricate examination questions or results.
