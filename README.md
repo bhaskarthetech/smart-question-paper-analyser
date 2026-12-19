@@ -1,6 +1,14 @@
 
 Smart Question Paper Analyser
 
+## 🚀 Live Demo
+Try the application here:
+https://xfwdv3nu8ddkkga.streamlit.app/
+
+## 📂 Source Code
+GitHub Repository:
+https://github.com/bhaskarthetech/smart-question-paper-analyser
+
 An ML-based project that extracts questions from PDF documents and classifies them according to Bloom's Taxonomy. It is designed to support engineering question-paper analysis and academic assessment.
 
 Project Overview
