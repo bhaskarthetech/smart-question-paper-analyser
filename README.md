@@ -95,12 +95,10 @@ The demonstration PDF overlaps with the assignment material used to build the da
 
 Project Artifacts
 
-- "project_backup.zip": Dataset, trained model, evaluation report and PDF analysis output.
-- "data/assignment_questions.csv": Combined assignment dataset.
-- "models/bloom_baseline.pkl": Trained baseline model.
-- "evaluation/baseline_results.json": Evaluation metrics.
-- "outputs/pdf_analysis.csv": PDF extraction and prediction results.
-
+- `app.py`: Streamlit web application.
+- `requirements.txt`: Required Python libraries.
+- `bloom_baseline (2).pkl`: Trained baseline ML model.
+- `project_backup.zip`: Complete project backup containing dataset, model, evaluation report and PDF analysis output.
 Limitations
 
 - Current dataset has 115 assignment questions, not 200 public examination-paper questions.
