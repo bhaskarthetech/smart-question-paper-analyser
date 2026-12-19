@@ -11,7 +11,7 @@ st.set_page_config(page_title="Smart Question Paper Analyser", page_icon="📘")
 st.title("📘 Smart Question Paper Analyser")
 st.write("AI-powered Engineering Question Paper Analysis")
 
-model = joblib.load("models/bloom_baseline.pkl")
+model = joblib.load("bloom_baseline (2).pkl")
 
 uploaded_file = st.file_uploader("Upload Question Paper PDF", type=["pdf"])
 
